@@ -32,7 +32,3 @@ var ddd = [
 ['2026-11-03',['30','34','05','32','10']],
 ['2026-11-02',['29','35','38','33','31']]
 ];
-
-if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { getNday: () => Nday, setNday: (v) => { Nday = v; }, ddd };
-}
